@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome & Themify Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/themify-icons@0.1.2/css/themify-icons.css"/>
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-white shadow custom-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="#">Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonial">Testimonial</a></li>
+           <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <span class="subtitle">Hello</span>
+                    <h1>I'm <span class="highlight">M.</span>Luqman</h1>
+                    <h2>Frontend Developer</h2>
+                    <p class="description">I'm a Frontend Web Developer who builds clean, responsive, and high-performing websites. I focus on creating smooth user experiences with modern HTML, CSS, and JavaScript.</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#hireModal">Hire Me</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-image">
+                        <img src="about image.jpg"  class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+      <div class="container">
+        <h2 class="section-title text-center mb-5" data-aos="fade-up">My Services</h2>
+        <div class="row">
+
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h4>Creative Design</h4>
+              <p>Visually striking layouts with a modern touch—designed to elevate user experience and brand impact.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+                <i class="fas fa-laptop"></i>
+              </div>
+              <h4>Web Design</h4>
+              <p>I build responsive, fast, and accessible websites using clean, semantic HTML, modern CSS, and JavaScript.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+               <i class="fas fa-code"></i>
+              </div>
+              <h4>Web Development</h4>
+              <p> I am an experienced web designer and developer, focused on creating responsive, user-friendly websites.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h4>Responsive Design</h4>
+              <p>I build layouts that adapt perfectly to all screen sizes—delivering a seamless experience on mobile.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+              <i class="fas fa-gears"></i>
+              </div>
+              <h4>Branding Identity</h4>
+              <p>I create consistent visual elements that define your brands look and feel—making it memorable indentity.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-card p-4 text-center shadow rounded">
+              <div class="icon mb-3 text-primary" style="font-size: 2.5rem;">
+               <i class="fas fa-phone"></i>
+              </div>
+              <h4>Support</h4>
+              <p>I provide ongoing support to ensure your website runs smoothly and remains up-to-date, helping you.</p>
+              <a href="#" class="read-more text-decoration-none text-primary">Read More</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">Latest Projects</h2>
+            <div class="row g-4">
+                <!-- Example Portfolio Item -->
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <img src="project image.png" loading="lazy" alt="..." class="img-fluid">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Project One</h3>
+                            <p>UI/UX Design</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repeat for others -->
+                 <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <img src="project img 4.jpg" loading="lazy" alt="..." class="img-fluid">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Project two</h3>
+                            <p>HTML CSS & JS Website</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img">
+                            <img src="project img 3.jpg" loading="lazy" alt="..." class="img-fluid">
+                        </div>
+                        <div class="portfolio-content">
+                            <h3>Project Three</h3>
+                            <p>JavaScript Calculator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="testimonial" class="testimonial-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5" data-aos="fade-up">Happy Clients Say</h2>
+      <div class="row">
+        <div class="col-md-6" >
+          <div class="testimonial-card">
+            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis."</p>
+            <div class="testimonial-author">
+              <i class="fas fa-user-circle"></i>
+              <div>
+                <h5>Michael Smith</h5>
+                <p>CEO, Tech Co</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6" >
+          <div class="testimonial-card">
+            <p>"Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."</p>
+            <div class="testimonial-author">
+              <i class="fas fa-user-circle"></i>
+              <div>
+                <h5>Sarah Johnson</h5>
+                <p>Designer, Design Studio</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Blog Section -->
+<section id="blog" class="section bg-light text-dark py-5">
+  <div class="container">
+    <h2 class=section-title text-center mb-5 data-aos="fade-right">Latest Blogs</h2>
+    <div class="row g-4">
+      <!-- Blog 1 -->
+      <div class="col-md-3">
+        <div class="card h-100 blog-card">
+          <img src="blog_html.webp" class="card-img-top" alt="Blog 1">
+          <div class="card-body">
+            <h5 class="card-title">Getting Started with HTML</h5>
+            <p class="card-text">A beginner's guide to HTML</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#blog1Modal">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 2 -->
+      <div class="col-md-3">
+        <div class="card h-100 blog-card">
+          <img src="blog_css.jpg" class="card-img-top" alt="Blog 2">
+          <div class="card-body">
+            <h5 class="card-title">CSS Tips for Beginners</h5>
+            <p class="card-text">Simple CSS tricks to style your pages</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#blog2Modal">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 3 -->
+      <div class="col-md-3">
+        <div class="card h-100 blog-card">
+          <img src="blog_java_script.webp" class="card-img-top" alt="Blog 3">
+          <div class="card-body">
+            <h5 class="card-title">JavaScript in Action</h5>
+            <p class="card-text">Interactive website magic using JS...</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#blog3Modal">Read More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog 4 -->
+      <div class="col-md-3">
+        <div class="card h-100 blog-card">
+          <img src="blog_responsive.webp" class="card-img-top" alt="Blog 4">
+          <div class="card-body">
+            <h5 class="card-title">Responsive Design Basics</h5>
+            <p class="card-text">Build websites for every screen size...</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#blog4Modal">Read More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for Blog 1 -->
+<div class="modal fade" id="blog1Modal" tabindex="-1" aria-labelledby="blog1ModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="blog1ModalLabel">Getting Started with HTML</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h3>Getting Started with HTML</h3>
+        <p><strong>HTML (HyperText Markup Language)</strong> is the backbone of every web page. It structures content, making it possible to display text, images, videos, and other elements in a meaningful way. Here’s a beginner’s guide on how to get started with HTML:</p>
+
+        <p>HTML consists of a series of elements that tell the browser how to display content. These elements are written using tags, such as <code>&lt;div&gt;</code>, <code>&lt;h1&gt;</code>, and <code>&lt;p&gt;</code>. Each tag has a specific purpose. For example, the <code>&lt;p&gt;</code> tag represents a paragraph of text, while the <code>&lt;h1&gt;</code> tag is used for the main heading of the page.</p>
+
+        <p>To start writing HTML, you need a basic understanding of these tags. An HTML document typically starts with a <code>&lt;!DOCTYPE html&gt;</code> declaration, followed by the opening <code>&lt;html&gt;</code> tag. Inside the <code>&lt;html&gt;</code> tag, you will find two main sections: the <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> tags. The <code>&lt;head&gt;</code> section contains metadata such as the page title, while the <code>&lt;body&gt;</code> section contains the visible content of the web page.</p>
+
+        <h4>Basic HTML Structure:</h4>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My First HTML Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome to My Website!&lt;/h1&gt;
+    &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h4>Key HTML Tags:</h4>
+        <ul>
+          <li><strong>&lt;h1&gt; to &lt;h6&gt;</strong> - Headings, from largest to smallest</li>
+          <li><strong>&lt;p&gt;</strong> - Paragraph tag</li>
+          <li><strong>&lt;a&gt;</strong> - Anchor tag for creating links</li>
+          <li><strong>&lt;img&gt;</strong> - Image tag for displaying pictures</li>
+        </ul>
+
+        <p>Once you have written your HTML code, save it as a .html file and open it in a browser. You will see the results of your work, from the heading to the paragraph text displayed on the page. With a little practice, you can start creating more complex pages with links, images, and other multimedia elements.</p>
+
+        <p>As you continue learning HTML, you will also come across additional tags such as <code>&lt;ul&gt;</code> for unordered lists, <code>&lt;ol&gt;</code> for ordered lists, and <code>&lt;div&gt;</code> for defining sections of a page. These elements will help you create more organized and engaging web pages.</p>
+
+        <h4>Tip:</h4>
+        <p>Always remember to close your HTML tags properly. For example, <code>&lt;p&gt;</code> has a closing tag <code>&lt;/p&gt;</code>, and <code>&lt;div&gt;</code> has a closing tag <code>&lt;/div&gt;</code>. This ensures that your code is well-structured and that the page displays correctly in the browser.</p>
+
+        <p>HTML is the starting point of every website, and mastering it will lay the foundation for learning CSS, JavaScript, and other web technologies that will take your skills to the next level. Keep practicing, and you’ll soon be able to build fully functional websites!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Modal for Blog -->
+
+<!-- Modal for Blog 2 -->
+<div class="modal fade" id="blog2Modal" tabindex="-1" aria-labelledby="blog2ModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="blog2ModalLabel">Getting Started with CSS</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h3>Getting Started with CSS</h3>
+        <p><strong>CSS (Cascading Style Sheets)</strong> is used to style and design your HTML pages. It controls how your website looks — like colors, fonts, spacing, and layout. If HTML is the structure of your house, then CSS is the paint and decoration!</p>
+
+        <p>With CSS, you can make your website beautiful and user-friendly. It helps you style text, add backgrounds, adjust spacing, and create layouts for desktop and mobile screens.</p>
+
+        <h4>How to Add CSS:</h4>
+        <ul>
+          <li><strong>Inline CSS:</strong> Inside an HTML tag using the <code>style</code> attribute.</li>
+          <li><strong>Internal CSS:</strong> Inside a <code>&lt;style&gt;</code> tag in the HTML <code>&lt;head&gt;</code>.</li>
+          <li><strong>External CSS:</strong> In a separate file (example: <code>style.css</code>) and linked to HTML using <code>&lt;link&gt;</code> tag.</li>
+        </ul>
+
+        <h4>Example of Internal CSS:</h4>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;style&gt;
+      body {
+        background-color: lightblue;
+      }
+      h1 {
+        color: darkblue;
+        text-align: center;
+      }
+      p {
+        font-size: 16px;
+      }
+    &lt;/style&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome to My Styled Page&lt;/h1&gt;
+    &lt;p&gt;CSS makes websites look better!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h4>Some Common CSS Properties:</h4>
+        <ul>
+          <li><strong>color:</strong> Changes the text color</li>
+          <li><strong>background-color:</strong> Adds a background color</li>
+          <li><strong>font-size:</strong> Changes the size of text</li>
+          <li><strong>margin:</strong> Adds space outside elements</li>
+          <li><strong>padding:</strong> Adds space inside elements</li>
+          <li><strong>border:</strong> Adds borders around elements</li>
+        </ul>
+
+        <p>You can also use classes and IDs to apply styles to specific elements. For example, if you add <code>class="title"</code> in an HTML tag, you can style it in CSS like this:</p>
+        <pre><code>.title {
+  color: green;
+  font-size: 20px;
+}</code></pre>
+
+        <h4>Tip:</h4>
+        <p>Always keep your CSS clean and organized. Try to use external CSS for better structure and easier updates.</p>
+
+        <p>By learning CSS, you can turn a simple HTML page into a professional-looking website. Once you're comfortable with CSS, you can explore advanced features like animations, transitions, and responsive design. Keep practicing, and your websites will look amazing!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Blog 3 -->
+
+
+<!-- Modal for Blog 3 -->
+<div class="modal fade" id="blog3Modal" tabindex="-1" aria-labelledby="blog3ModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="blog3ModalLabel">Getting Started with JavaScript</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h3>Getting Started with JavaScript</h3>
+        <p><strong>JavaScript</strong> is a programming language used to make websites interactive. While HTML creates the structure and CSS styles the page, JavaScript adds life to your site — like buttons that work, forms that respond, and sliders that move.</p>
+
+        <p>It runs in the browser and allows users to interact with the page. For example, when you click a button and something changes on the screen, that’s JavaScript working behind the scenes.</p>
+
+        <h4>How to Add JavaScript:</h4>
+        <ul>
+          <li><strong>Inline:</strong> Inside an HTML element using the <code>onclick</code> attribute.</li>
+          <li><strong>Internal:</strong> Inside a <code>&lt;script&gt;</code> tag in the HTML file.</li>
+          <li><strong>External:</strong> In a separate file (example: <code>script.js</code>) and linked with <code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></li>
+        </ul>
+
+        <h4>Example of Internal JavaScript:</h4>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My First JavaScript Page&lt;/title&gt;
+    &lt;script&gt;
+      function showMessage() {
+        alert("Hello! Welcome to my website.");
+      }
+    &lt;/script&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;button onclick="showMessage()"&gt;Click Me&lt;/button&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h4>Basic JavaScript Concepts:</h4>
+        <ul>
+          <li><strong>Variables:</strong> Store data (example: <code>let name = "Ali";</code>)</li>
+          <li><strong>Functions:</strong> Group code to run when called</li>
+          <li><strong>Events:</strong> Actions like clicking, typing, or hovering</li>
+          <li><strong>Conditions:</strong> Run code only if something is true</li>
+          <li><strong>Loops:</strong> Repeat code multiple times</li>
+        </ul>
+
+        <p>JavaScript is case-sensitive and uses <code>;</code> to end statements. It also allows you to select HTML elements and change them dynamically using the <code>document</code> object.</p>
+
+        <h4>Simple Example:</h4>
+        <pre><code>&lt;p id="demo"&gt;Hello&lt;/p&gt;
+&lt;button onclick="changeText()"&gt;Change Text&lt;/button&gt;
+
+&lt;script&gt;
+  function changeText() {
+    document.getElementById("demo").innerHTML = "You clicked the button!";
+  }
+&lt;/script&gt;</code></pre>
+
+        <h4>Tip:</h4>
+        <p>Start small with JavaScript and practice often. Try making buttons, alerts, and simple changes to your page. Later, you can learn advanced topics like loops, arrays, and working with forms.</p>
+
+        <p>JavaScript makes your website interactive and fun. Keep learning it along with HTML and CSS, and soon you'll be able to build full-featured websites and apps!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Blog 4 -->
+
+<!-- Modal for Blog 4 -->
+<div class="modal fade" id="blog4Modal" tabindex="-1" aria-labelledby="blog4ModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="blog4ModalLabel">Getting Started with Bootstrap</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <h3>Getting Started with Bootstrap</h3>
+        <p><strong>Bootstrap</strong> is a free and powerful front-end framework used to build responsive and good-looking websites quickly. It includes ready-made design templates, buttons, grids, forms, and much more.</p>
+
+        <p>Instead of writing all the CSS from scratch, you can use Bootstrap classes to style your HTML elements with just a few lines of code. It's especially useful for beginners who want their websites to look clean and professional.</p>
+
+        <h4>How to Add Bootstrap:</h4>
+        <p>You can use Bootstrap by linking it from a CDN (Content Delivery Network):</p>
+        <pre><code>&lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;</code></pre>
+        <p>Also add the Bootstrap JavaScript file before the closing <code>&lt;/body&gt;</code> tag:</p>
+        <pre><code>&lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;</code></pre>
+
+        <h4>Basic Example:</h4>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My Bootstrap Page&lt;/title&gt;
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;div class="container mt-5"&gt;
+      &lt;h1 class="text-primary"&gt;Welcome to Bootstrap!&lt;/h1&gt;
+      &lt;p class="lead"&gt;This is a simple paragraph styled with Bootstrap.&lt;/p&gt;
+      &lt;button class="btn btn-success"&gt;Click Me&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <h4>Popular Bootstrap Classes:</h4>
+        <ul>
+          <li><strong>container:</strong> Adds padding and centers content</li>
+          <li><strong>btn, btn-primary, btn-danger:</strong> Styles buttons with different colors</li>
+          <li><strong>text-center, text-success:</strong> Aligns or colors text</li>
+          <li><strong>row, col:</strong> Used for grid layout</li>
+          <li><strong>mt-3, p-2:</strong> Margin top and padding utilities</li>
+        </ul>
+
+        <p>Bootstrap is mobile-friendly by default, meaning your website will look good on phones, tablets, and computers without writing extra code.</p>
+
+        <h4>Tip:</h4>
+        <p>Start by using Bootstrap’s layout system (containers, rows, and columns) to create page sections. Then add buttons, cards, and alerts to make your site look more professional.</p>
+
+        <p>With Bootstrap, even a beginner can build clean and responsive websites in no time. Keep exploring its components and try creating your own landing pages, forms, and navigation bars!</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- My Skills Section -->
+<section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">My Skills</h2>
+            <div class="row">
+                <!-- Example Skill Item -->
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3>HTML</h3>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Repeat for other skills -->
+                 <div class="col-md-6" data-aos="fade-right">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3>CSS</h3>
+                            <span>88%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3>JavaScript</h3>
+                            <span>82%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 82%" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="fade-right">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3>Bootstrap</h3>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title text-center" data-aos="fade-up">Have Any Project in Mind?</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8" data-aos="fade-up">
+                    <form class="contact-form" id="contactForm">
+                    <div class="row">
+                    <div class="col-md-6">
+                   <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                 </div>
+                 <div class="col-md-6">
+                 <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                 </div>
+                </div>
+                 <textarea class="form-control" rows="5" id="message" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Thank You Modal -->
+<div id="thankYouModal" class="thank-you-modal">
+  <div class="thank-you-box">
+   <div class="checkmark">&#10004;</div>
+    <h2>Thank You!</h2>
+    <p>Your request has been submitted successfully.</p>
+    <button onclick="closeThankYou()" class="close-btn">Close</button>
+  </div>
+</div>
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="hireModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Get Started</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form class="hire-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <select class="form-control" required>
+                                <option value="">Select Service</option>
+                                <option value="web-design">Creative Design</option>
+                                <option value="ui-design">Web Development</option>
+                                <option value="branding">Branding Identity</option>
+                                <option value="branding">Landing Page</option>
+                                <option value="branding">Support</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Project Details" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Get Quotation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p>&copy; 2025 PORTFOLIO. All rights reserved.</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f" style="padding-right: 3px;"></i></a>
+                        <a href="http://tiktok.com/@code_withluqman"><i class="fab fa-tiktok" style="padding-right: 3px;"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fab fa-instagram" style="padding-right: 3px;"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a href="#" class="back-to-top" id="backToTopBtn" aria-label="Back to Top">&#8593;</a>
+    <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
